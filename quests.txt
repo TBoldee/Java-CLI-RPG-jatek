@@ -1,0 +1,5 @@
+quest-Slay the dragon
+Kill the dragon in its Cave.
+reward-500
+target-dragon1
+location-city square

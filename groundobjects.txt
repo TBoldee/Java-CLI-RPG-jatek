@@ -1,0 +1,27 @@
+groundobject-Bed
+description-An old, broken bed. It has bugs on it. You back away...
+location-abandoned building
+
+groundobject-Wardrobe
+description-An old, dusty wardrobe, with something skittering inside.
+location-abandoned building
+
+groundobject-Bookshelf
+description-A bookshelf with dozens of old, dusty tomes and books. One of them seems a lot cleaner than the rest.
+location-abandoned building
+
+groundobject-Egg
+description-A red egg the size of a small dog.
+location-cave
+
+objecteffect-spawnereffect
+spawns-dragon1
+parentobject-egg
+
+objecteffect-unlockereffect
+unlocks-hidden room
+parentobject-bookshelf
+
+objecteffect-spawnereffect
+spawns-rat1
+parentobject-wardrobe

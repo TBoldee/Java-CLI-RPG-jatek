@@ -1,0 +1,95 @@
+item-armor
+name-Boots of Swiftness
+type-boots
+HP increase-0
+Physical Defense Increase-2
+Magic Defense Increase-0
+Physical Boost Increase-3
+Magic Boost Increase-0
+Description-The agility this pair of boots provides the wearer can greatly increase their effectiveness in battle.
+Location-player
+
+item-armor
+name-Helmet of Prismatic Refraction
+type-helmet
+HP increase-2
+Physical Defense Increase-1
+Magic Defense Increase-4
+Physical Boost Increase-0
+Magic Boost Increase-2
+Description-This helmet is made of a material that refracts magic like it does light, providing immense resistance.
+Location-waterfall
+
+item-weapon
+name-Meteorite sword
+type-sword
+Physical Damage-5
+Magic Damage-0
+Pure Magic Damage-0
+Description-This sword makes the user act silly.
+location-player
+
+item-basic
+name-Sealed Letter
+type-basic
+Description-Yo momma
+Location-hidden room
+
+item-accessory
+name-Sapphire Necklace
+type-accessory
+HP increase-2
+Physical Boost Increase-0
+Magic Boost Increase-3
+Description-This necklace boosts the wearer's magical attunement, and vitality.
+location-player
+
+item-accessory
+name-Spinel Ring
+type-accessory
+HP increase-10
+Physical Boost Increase-5
+Magic Boost Increase-0
+Description-This ring boosts the wearer's strength.
+location-hidden room
+
+item-weapon
+name-Ghael's Sword
+type-sword
+PhysDmg-0
+MagicDmg-0
+PureMagicDmg-6
+Desc-What this sword lacks in durability and sharpness, it makes up for with a powerful enchantment, capable of slicing through all armor.
+location-smithy
+cost-100
+
+item-weapon
+name-Wand of Blasting
+type-wand
+PhysDmg-0
+MagicDmg-7
+PureMagicDmg-0
+Desc-The elegant look of this mahogany wand don't greatly contrast the unbridled destruction it can cause.
+location-smithy
+cost-200
+
+item-armor
+name-Sootsteel Chestplate
+type-chestplate
+HP increase-0
+Physical Defense Increase-2
+Magic Defense Increase-2
+Physical Boost Increase-0
+Magic Boost Increase-0
+Description-A chestplate expertly crafted from sootsteel, the signature material forged using sootfire.
+Location-smithy
+cost-10
+
+item-accessory
+name-Family ring
+type-accessory
+HP increase-5
+Physical Boost Increase-0
+Magic Boost Increase-0
+Description-This family ring gives you increased vitality.
+location-player

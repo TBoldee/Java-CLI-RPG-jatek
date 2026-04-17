@@ -1,0 +1,44 @@
+area City gate
+start
+You arrive in front of the gates of Sootfire, one of the most famous forge-cities of the continent. The guards seem distrustful, though they won't stop you from entering the City Square. Alternatively, you could head further down the dirt road into the Woods.
+open-true
+
+area City Square
+p:city gate:l
+Inside the City Square you can only see a handful of people, it is otherwise empty. An elderly man approaches you, telling you about a Dragon who has been terrorizing the locals. He tells you its nest is inside a cave across the river. You can also see a Smithy, which could be beneficial to check out, as well as an odd Abandoned Building on the other side.
+open-true
+
+area Woods
+p:city gate:r
+Light barely seeps through the dense crowns of the trees, giving you an almost eerie feeling as you make your way through. At the end of the path you see what seems to be a Clearing.
+open-true
+
+area Cave
+p:clearing:l
+The cave is shallow, sunlight still illuminates most of it by the time you spot what appears to be the dragon's nest... There seems to be an Egg inside.
+open-true
+
+area Clearing
+p:woods:r
+The eerie darkness of the woods fades as the trees thin out, and you arrive at a circular clearing in the woods with a river cutting through it. The grass is oddly scarce, and some of the trees near the edge seem burnt. Were it not for the incessant noise of the nearby waterfall, it would be completely quiet. You're on the right track to find the Cave.
+open-true
+
+area Smithy
+p:city square:l
+Inside the smithy a young woman greets you. Her face is red - due to the scorching heat emanating from the massive forge situated in the corner no doubt. She brings to your attention a collection of items for purchase, and after hearing about your quest to slay the dragon, she gives you a discount on the chestplate.
+open-true
+
+area Abandoned Building
+p:city square:r
+You enter a dark, dusty old building which creaks and groans with each of your steps. There's not much in there, just an old Bed, Wardrobe, and Bookshelf.
+open-true
+
+area Hidden Room
+p:Abandoned Building:l
+The room is completely dark, and you stumble into something heavy. Upon inspecting it with your hands, you come to the conclusion that it is a chest. Inside, you find some sort of Accessory, and a Sealed Letter.
+open-false
+
+area Waterfall
+p:clearing:r
+Blue light fills the tiny cave behind the waterfall, which refracts beautifully off of the shine of a Helmet on the floor.
+open-true

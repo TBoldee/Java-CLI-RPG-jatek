@@ -1,0 +1,21 @@
+monster Dragon
+dragon1
+HP-42
+Physical Defense-3
+Magic Defense-1
+attack-Bite-8-75
+magicAttack-Fire Breath-11-25
+description-An adolescent red Dragon, seems very defensive about its egg.
+location-cave
+active-false
+
+monster Rat
+rat1
+HP-5
+Physical Defense-0
+Magic Defense-0
+attack-Bite-2-99
+magicAttack-Squeak-10000-1
+description-A fat rat.
+location-abandoned building
+active-false
